@@ -1,0 +1,9 @@
+services:
+  # Interface gráfica (Streamlit) — http://localhost:8501
+  # Sobe com:  docker compose up --build
+  web:
+    build: .
+    image: simulador-mmu-web
+    container_name: simulador-mmu-web
+    ports:
+      - "8501:8501"

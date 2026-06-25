@@ -1,0 +1,9 @@
+# Backing store gerado em tempo de execução (memória virtual em disco)
+data/
+
+# Artefatos Python
+__pycache__/
+*.pyc
+
+# Saída local (o exemplo versionado é saida_exemplo.txt)
+*.log

@@ -1,0 +1,4 @@
+# Dependências da interface gráfica (app.py).
+# O CLI (simulator.py) NÃO precisa de nada além da biblioteca padrão.
+streamlit>=1.49
+pandas>=2.0
